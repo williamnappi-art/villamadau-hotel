@@ -34,11 +34,11 @@
     "imageAlt": "Colazione del Villa Madau: croissant, frutta fresca e caffè"
   },
   "anticipo": {
-    "label": "Prenotazione anticipata",
-    "title": "Prenotate in anticipo,",
+    "label": "Late check-out incluso",
+    "title": "Il primo gennaio,",
     "titleItalic": "partite senza fretta",
-    "p1": "Prenotando entro il 15 dicembre, il late check-out fino alle ore 16:00 del primo gennaio è incluso, per le camere riservate alla promozione. Una mattina — e buona parte del pomeriggio — senza orologio.",
-    "badge": "Entro il 15 dicembre · check-out alle 16:00"
+    "p1": "Il late check-out fino alle ore 16:00 del primo gennaio è incluso nel soggiorno. Una mattina — e buona parte del pomeriggio — senza orologio.",
+    "badge": "Check-out alle 16:00 · incluso"
   },
   "inclusi": {
     "label": "Cosa comprende",
@@ -49,7 +49,7 @@
       "Una notte in camera matrimoniale per due persone",
       "Colazione del primo gennaio con servizio flessibile, secondo le modalità comunicate dall’hotel",
       "Tutti i comfort della camera e Wi-Fi",
-      "Late check-out fino alle ore 16:00 per chi prenota entro il 15 dicembre (camere promozionali limitate)",
+      "Late check-out fino alle ore 16:00 del primo gennaio",
       "10% di sconto sulle pietanze del pranzo del primo gennaio al Federico’s (bevande escluse)",
       "Suggerimenti digitali per passeggiate e luoghi da scoprire nei dintorni di Pula"
     ],
@@ -59,8 +59,8 @@
   },
   "prezzo": {
     "label": "Capodanno a Villa Madau · per due persone",
-    "price": "209 €",
-    "sub": "a coppia · camera + colazione",
+    "price": "105 €",
+    "sub": "camera per due persone · colazione e late check-out",
     "nota": "La cena del 31 dicembre è facoltativa e si paga a parte, scegliendo liberamente dal menù à la carte.",
     "invito": "Prenotate il vostro Capodanno a Villa Madau. Il lusso della calma vi aspetta.",
     "cta": "Richiedi disponibilità",
@@ -99,11 +99,11 @@
       },
       {
         "q": "Quanto costa il Capodanno a Villa Madau?",
-        "a": "209 € a coppia per una notte in camera matrimoniale con colazione del 1° gennaio. La cena è esclusa e facoltativa."
+        "a": "105 € per una notte in camera matrimoniale per due persone, con colazione del 1° gennaio e late check-out fino alle 16:00. La cena è esclusa e facoltativa."
       },
       {
         "q": "Fino a che ora si può lasciare la camera il 1° gennaio?",
-        "a": "Per chi prenota entro il 15 dicembre il late check-out fino alle ore 16:00 è incluso, limitatamente alle camere riservate alla promozione."
+        "a": "Il late check-out fino alle ore 16:00 è incluso nel soggiorno."
       },
       {
         "q": "Cosa si può fare a Pula il 1° gennaio?",

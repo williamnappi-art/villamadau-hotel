@@ -34,11 +34,11 @@
     "imageAlt": "Breakfast at Villa Madau: croissants, fresh fruit and coffee"
   },
   "anticipo": {
-    "label": "Early booking",
-    "title": "Book early,",
+    "label": "Late check-out included",
+    "title": "On the first of January,",
     "titleItalic": "leave without hurry",
-    "p1": "Book by 15 December and late check-out until 4 pm on the first of January is included, for the rooms reserved for this offer. A morning — and much of the afternoon — with no clock.",
-    "badge": "By 15 December · check-out at 4 pm"
+    "p1": "Late check-out until 4 pm on the first of January is included in your stay. A morning — and much of the afternoon — with no clock.",
+    "badge": "Check-out at 4 pm · included"
   },
   "inclusi": {
     "label": "What’s included",
@@ -49,7 +49,7 @@
       "One night in a double room for two",
       "Breakfast on 1 January with flexible service, as arranged with the hotel",
       "All room comforts and Wi-Fi",
-      "Late check-out until 4 pm for bookings made by 15 December (limited promotional rooms)",
+      "Late check-out until 4 pm on the first of January",
       "10% off food at Federico’s for lunch on 1 January (drinks excluded)",
       "Digital suggestions for walks and places to discover around Pula"
     ],
@@ -59,8 +59,8 @@
   },
   "prezzo": {
     "label": "New Year at Villa Madau · for two",
-    "price": "€209",
-    "sub": "per couple · room + breakfast",
+    "price": "€105",
+    "sub": "room for two · breakfast and late check-out",
     "nota": "Dinner on 31 December is optional and paid separately, chosen freely from the à la carte menu.",
     "invito": "Book your New Year’s Eve at Villa Madau. The luxury of calm awaits you.",
     "cta": "Check availability",
@@ -99,11 +99,11 @@
       },
       {
         "q": "How much does New Year’s Eve at Villa Madau cost?",
-        "a": "€209 per couple for one night in a double room with breakfast on 1 January. Dinner is excluded and optional."
+        "a": "€105 for one night in a double room for two, with breakfast on 1 January and late check-out until 4 pm. Dinner is excluded and optional."
       },
       {
         "q": "Until what time can we keep the room on 1 January?",
-        "a": "For bookings made by 15 December, late check-out until 4 pm is included, limited to the rooms reserved for this offer."
+        "a": "Late check-out until 4 pm is included in your stay."
       },
       {
         "q": "What can you do in Pula on 1 January?",

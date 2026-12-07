@@ -11,13 +11,13 @@ import { HOTEL, PHONE_HREF, whatsappUrl } from '@/lib/hotel.config'
 
 // ─────────────────────────────────────────────────────────────
 // Capodanno 2027 "Il lusso della calma" — 31/12/2026 → 1/1/2027
-// Soggiorno: 209 € a coppia, camera matrimoniale + colazione del 1° gennaio.
+// Soggiorno: 105 € camera per due persone, con colazione del 1° gennaio e late check-out.
 // Cena del 31: facoltativa, à la carte al Federico's, NON inclusa.
-// Late check-out 16:00 per prenotazioni entro il 15 dicembre (camere limitate).
+// Late check-out 16:00 incluso (dal 7/12/2026 non più legato alla prenotazione entro il 15/12).
 // Testi in messages/*/capodanno.json — dopo il 1° gennaio togliere la pagina
 // dalla home/Da non perdere e dalla sitemap.
 // ─────────────────────────────────────────────────────────────
-const PREZZO = '209'
+const PREZZO = '105'
 const PATH = '/capodanno-a-pula'
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
